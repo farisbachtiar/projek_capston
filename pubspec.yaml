@@ -1,24 +1,35 @@
-name: myheadsyle
+name: myheadstyle
 description: "A new Flutter project."
 publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.0.0 # Mendukung range luas
+  sdk: ^3.0.0
 
 dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-
-  # Firebase - Gunakan versi terbaru agar bug Pigeon hilang
+  flutter_colorpicker: ^1.1.0
+  http: ^1.6.0
+  shared_preferences: ^2.2.2
+  device_info_plus: ^12.3.0
+  google_sign_in: ^6.2.1 
+  # Firebase
   firebase_core: ^3.10.1
   firebase_auth: ^5.4.1
   cloud_firestore: ^5.6.0
 
-  # Network & Image
-  http: ^1.1.0
+  # Image
   image_picker: ^1.0.4
+  cached_network_image: ^3.3.1
+  intl: ^0.19.0
+
+  # SIMPAN GAMBAR (SESUAI PERINTAH)
+  gal: ^2.3.2
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.5
+  path: ^1.9.0
 
 dev_dependencies:
   flutter_test:
@@ -28,6 +39,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  # PENTING: Daftarkan logo kamu disini agar tidak error saat login
   assets:
     - assets/logo.png
+    - assets/images/hair/male/
+    - assets/images/hair/female/
+    - assets/images/glasses/
+    - assets/images/hijab/
